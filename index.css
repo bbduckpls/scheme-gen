@@ -1,0 +1,159 @@
+html, body, h1, ol {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1F293A;
+    color: #D5D4D8;
+}
+
+body, option, button {
+    font-family: "Inter", sans-serif;
+}
+
+button, input, select {
+    cursor: pointer;
+}
+
+/* CONTENT */
+
+h1 {
+    text-align: center;
+    padding-top: 1em;
+}
+
+ol {
+    list-style-position: inside;
+}
+
+.input {
+    margin-bottom: 0.5em
+}
+
+#generate-btn {
+    background-color: #3D4B60;
+    font-weight: 500;
+    font-size: 12px;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 11px 13px;
+}
+
+/* SECTIONS */
+
+div {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* spacing of label to input */
+}
+
+
+.section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em 10em;
+}
+
+/* CUSTOM SELECT */
+
+select,
+::picker(select) {
+    appearance: base-select;
+}
+
+select:hover,
+select:focus {
+    background-color: #3D4B60;
+}
+
+select {
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: 0.4s;
+    width: 312px;
+}
+
+select::picker-icon {
+    color: #D5D4D8;
+    content: url("/icons/arrow-down.png");
+    transition: 0.4s rotate;
+}
+
+select:open::picker-icon {
+  rotate: 180deg;
+}
+
+::picker(select) {
+    border: none;
+    background: none;
+    top: calc(anchor(bottom) + 5px);
+    box-shadow: 0px 10px 15px #000000;
+}
+
+option, form {
+    display: flex;
+    align-items: center;
+    background: #1F293A;
+    color: #D5D4D8;
+    transition: 0.4s;
+    gap: 2em;
+}
+
+option {
+    padding: 8px 12px;
+}
+
+option:first-of-type {
+  border-radius: 8px 8px 0 0;
+}
+
+option:last-of-type {
+  border-radius: 0 0 8px 8px;
+}
+
+option:not(option:last-of-type) {
+  border-bottom: none;
+}
+
+option:hover,
+option:focus {
+    background-color: #3D4B60;
+}
+
+option:checked {
+  font-weight: bold;
+}
+
+option::checkmark {
+    order: 1;
+    margin-left: auto;
+    color: #5A8DFF;
+    content: url("/icons/check.png");
+}
+
+/* COLOR BLOCKS */
+
+.color-container {
+    display: flex;
+}
+
+.color-container > div {
+    flex: 1; /* makes every color container child have equal width in the flex container */
+}
+
+.color-block {
+    flex-direction: column;
+}
+
+.color-div {
+    height: 60vh;
+    width: 100%;
+}
+
+.color-block p {
+    font-weight: 600;
+    line-height: 24px;
+}
